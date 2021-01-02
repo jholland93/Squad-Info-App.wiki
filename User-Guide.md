@@ -9,6 +9,9 @@
 * Delete player data from database
 * Search for players by name with search bar functionality.
 
+*The app comes preloaded with example player data which can be easily deleted and replaced.*
+
+
 
 
 
