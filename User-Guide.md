@@ -11,8 +11,9 @@
 
 
 
-## The application consists of 8 components:
+### The application consists of 8 components:
 
+### Welcome
 ### Welcome
 ### Welcome
 ### Welcome
