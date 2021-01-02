@@ -13,11 +13,27 @@
 
 ### The application consists of 8 components:
 
-### Welcome
-### Welcome
-### Welcome
-### Welcome
-### Welcome
+### welcomePage
+Acts as a point of entry to the application. Displays the SQUADINFO logo, a high level description of the application and a 'Get Started' button which will bring the user to the viewPlayers component.
 
+### viewPlayers
+
+### playerItem
+Contains all player data
+
+### players
+Holds all created playerItems
+
+### addPlayer
+Allows user to create a 
+
+### editPlayer
+Simple form which allows
+ 
+### header
+Header component contains the logo, search bar, and add player button. Only used with viewPlayers component but could be easily included across pages if application was expanded further.
+
+### footer
+Simple footer used across the site - contains a link to this Github repo.
 
 
