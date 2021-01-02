@@ -14,7 +14,9 @@
 
 
 ### Welcome Page
-The Welcome Page is the first page the user will see when they begin to use the application. This provides a brief description of the application's purpose and has a button to bring the player to the main application page.<img width="950" alt="welcomePage" src="https://user-images.githubusercontent.com/36623271/103463373-cb018280-4d23-11eb-8b6d-6dd9e65775a2.png">
+The Welcome Page is the first page the user will see when they begin to use the application. This provides a brief description of the application's purpose and has a button to bring the player to the main application page.
+<br/>
+<img width="950" alt="welcomePage" src="https://user-images.githubusercontent.com/36623271/103463373-cb018280-4d23-11eb-8b6d-6dd9e65775a2.png">
 
 ### View Players Page
 <br/>
