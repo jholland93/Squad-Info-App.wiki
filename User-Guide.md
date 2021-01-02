@@ -11,7 +11,9 @@
 
 *The app comes preloaded with example player data which can be easily deleted and replaced.*
 
+### Player Card
 <img width="145" alt="messiStats" src="https://user-images.githubusercontent.com/36623271/103463367-c2a94780-4d23-11eb-87b3-eeb95846ac3b.png">
+A card is created for each player which the user creates. Pressing the navy edit icon will bring the user to the edit player form page while the red delete button will permanently delete the player card.
 
 
 
