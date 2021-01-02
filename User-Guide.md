@@ -49,6 +49,9 @@ The Edit Player page contains a form whereby the user can change whatever detail
 
 
 
+For information on how to get started with this application, please view the README available [here](https://github.com/jholland93/datarep_project)
+
+
 
 
 
