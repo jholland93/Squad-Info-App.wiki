@@ -14,6 +14,7 @@
 
 
 ### Welcome Page
+<br/>
 The Welcome Page is the first page the user will see when they begin to use the application. This provides a brief description of the application's purpose and has a button to bring the player to the main application page.
 <br/>
 <img width="950" alt="welcomePage" src="https://user-images.githubusercontent.com/36623271/103463373-cb018280-4d23-11eb-8b6d-6dd9e65775a2.png">
@@ -24,14 +25,20 @@ The Welcome Page is the first page the user will see when they begin to use the 
 
 ### Player Card
 <br/>
-A Player Card is created for each player which the user creates. Pressing the navy edit icon will bring the user to the edit player form page while the red delete button will permanently delete the player card.<img width="200" alt="messiCard" src="https://user-images.githubusercontent.com/36623271/103463367-c2a94780-4d23-11eb-87b3-eeb95846ac3b.png">
+A Player Card is created for each player which the user creates. Pressing the navy edit icon will bring the user to the edit player form page while the red delete button will permanently delete the player card.
+<br/>
+<img width="200" alt="messiCard" src="https://user-images.githubusercontent.com/36623271/103463367-c2a94780-4d23-11eb-87b3-eeb95846ac3b.png">
 
 ### Add Player
 <br/>
-The Add Player page contains a form which allows the user to create a new Player Card by entering values into each form input and selecting the Add Player button. On successfully creating a new Player Card, the user will be returned to the View Players page.<img width="945" alt="addPlayer" src="https://user-images.githubusercontent.com/36623271/103463378-d359bd80-4d23-11eb-8dce-e96707f7269c.PNG">
+The Add Player page contains a form which allows the user to create a new Player Card by entering values into each form input and selecting the Add Player button. On successfully creating a new Player Card, the user will be returned to the View Players page.
+<br/>
+<img width="945" alt="addPlayer" src="https://user-images.githubusercontent.com/36623271/103463378-d359bd80-4d23-11eb-8dce-e96707f7269c.PNG">
 
 ### Edit Player
-The Edit Player page contains a form whereby the user can change whatever details they want by changing the existing form values and clicking the Update button. On successful update the user will be returned to the View Players page.<img width="945" alt="editPlayer" src="https://user-images.githubusercontent.com/36623271/103463382-d9e83500-4d23-11eb-851c-e67fcd0e7cc5.PNG">
+The Edit Player page contains a form whereby the user can change whatever details they want by changing the existing form values and clicking the Update button. On successful update the user will be returned to the View Players page.
+<br/>
+<img width="945" alt="editPlayer" src="https://user-images.githubusercontent.com/36623271/103463382-d9e83500-4d23-11eb-851c-e67fcd0e7cc5.PNG">
 
 
 
