@@ -11,6 +11,7 @@
 
 *The app comes preloaded with example player data which can be easily deleted and replaced.*
 
+<img width="145" alt="messiStats" src="https://user-images.githubusercontent.com/36623271/103463367-c2a94780-4d23-11eb-87b3-eeb95846ac3b.png">
 
 
 
