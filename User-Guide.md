@@ -22,9 +22,9 @@ The Welcome Page is the first page the user will see when they begin to use the 
 
 ### View Players Page
 <br/><br/>
-<img width="949" alt="viewPlayers" src="https://user-images.githubusercontent.com/36623271/103463386-deace900-4d23-11eb-8ff2-8bd2addce56b.PNG">
-<br/><br/>
 The View Players page acts as the main application page. Her the user can view all created Player Cards, use the search bar to search through all player cards for an individual player and select the large plus icon in the top right of the page to add a new player to the page.
+<br/><br/>
+<img width="949" alt="viewPlayers" src="https://user-images.githubusercontent.com/36623271/103463386-deace900-4d23-11eb-8ff2-8bd2addce56b.PNG">
 <br/><br/><br/>
 
 ### Player Card
