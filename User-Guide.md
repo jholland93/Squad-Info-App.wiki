@@ -46,10 +46,10 @@ The Edit Player page contains a form whereby the user can change whatever detail
 <br/><br/>
 <img width="945" alt="editPlayer" src="https://user-images.githubusercontent.com/36623271/103463382-d9e83500-4d23-11eb-851c-e67fcd0e7cc5.PNG">
 
+<br/><br/><br/>
 
 
-
-For information on how to get started with this application, please view the README available [here](https://github.com/jholland93/datarep_project)
+**For information on how to get started with this application, please view the README available [here](https://github.com/jholland93/datarep_project)**
 
 
 
